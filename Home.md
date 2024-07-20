@@ -1,0 +1,1 @@
+Cyber Security Placement Training, what I learnt everyday?
