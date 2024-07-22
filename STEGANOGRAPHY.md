@@ -1,5 +1,7 @@
 DAY - 04
 # What is Steganography?
+Steganography is a method of hiding secret data, by embedding it into an audio, video, image, or text file. It is one of the methods employed to protect secret or sensitive data from malicious attacks. The word Steganography is derived from two Greek words- ‘stegos’ meaning ‘to cover’ and ‘grayfia’, meaning ‘writing’, thus translating to ‘covered writing’, or ‘hidden writing’.
+
 
 **STEP 1** : Download an image and create a text file (filename.txt).
 
