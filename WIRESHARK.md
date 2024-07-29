@@ -1,6 +1,6 @@
 DAY - 01
 # What is Wireshark?
-➢ Wireshark is a network packet analyzer. A network packet analyzer presents captured packet data in as much detail as possible. Wireshark is available for free, is open source and is one of the best packet analyzers available today.
+> Wireshark is a network packet analyzer. A network packet analyzer presents captured packet data in as much detail as possible. Wireshark is available for free, is open source and is one of the best packet analyzers available today.
 
 **STEP 1**: Wireshark is a pre-installed tool in kali linux. Open the Wireshark,
 check the internet connectivity and select the interface.
