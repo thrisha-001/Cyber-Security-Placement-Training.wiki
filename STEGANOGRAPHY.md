@@ -1,6 +1,6 @@
 DAY - 04
 # What is Steganography?
-Steganography is a method of hiding secret data, by embedding it into an audio, video, image, or text file. It is one of the methods employed to protect secret or sensitive data from malicious attacks. The word Steganography is derived from two Greek words- ‘stegos’ meaning ‘to cover’ and ‘grayfia’, meaning ‘writing’, thus translating to ‘covered writing’, or ‘hidden writing’.
+> Steganography is a method of hiding secret data, by embedding it into an audio, video, image, or text file. It is one of the methods employed to protect secret or sensitive data from malicious attacks. The word Steganography is derived from two Greek words- ‘stegos’ meaning ‘to cover’ and ‘grayfia’, meaning ‘writing’, thus translating to ‘covered writing’, or ‘hidden writing’.
 
 
 **STEP 1** : Download an image and create a text file (filename.txt).
@@ -18,7 +18,7 @@ Steganography is a method of hiding secret data, by embedding it into an audio, 
 
 ![3](https://github.com/user-attachments/assets/e4d241ef-6d72-4177-9810-3bd5a95a2c78)
 
- Perform the above given steps for zip file. Command - “copy /b image.zip+filename.txt output.jpg”.
+ `Perform the above given steps for zip file. Command - “copy /b image.zip+filename.txt output.jpg”.`
 
 <img width="1470" alt="Screenshot 2024-07-20 at 7 04 05 PM" src="https://github.com/user-attachments/assets/bf48311a-8dfc-4bd2-8c03-697451ea3a8e">
 
