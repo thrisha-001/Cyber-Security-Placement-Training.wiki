@@ -1,6 +1,6 @@
 DAY -07
 # What is DNS Server ?
-The [Domain Name System (DNS)](https://www.ibm.com/topics/dns) allows users to access websites using domain names and URLs rather than complex numerical internet protocol (IP) addresses. DNS servers translate the website domain names users search in web browsers into corresponding numerical IP addresses. This process is known as DNS resolution. 
+> The [Domain Name System (DNS)](https://www.ibm.com/topics/dns) allows users to access websites using domain names and URLs rather than complex numerical internet protocol (IP) addresses. DNS servers translate the website domain names users search in web browsers into corresponding numerical IP addresses. This process is known as DNS resolution. 
 
 **STEP 1** : Open CISCO Packet Tracer.
 
