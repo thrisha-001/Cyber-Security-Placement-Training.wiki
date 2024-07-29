@@ -1,7 +1,7 @@
 DAY - 09
 
 # What is Crunch tool?
-Crunch is a wordlist generating tool that comes pre-installed with Kali Linux. It is used to generate custom keywords based on wordlists. It generates a wordlist with permutation and combination. We could use some specific patterns and symbols to generate a wordlist.
+> Crunch is a wordlist generating tool that comes pre-installed with Kali Linux. It is used to generate custom keywords based on wordlists. It generates a wordlist with permutation and combination. We could use some specific patterns and symbols to generate a wordlist.
 
 **STEP 1** : To install crunch tool use the following command : `apt install crunch`.
 
