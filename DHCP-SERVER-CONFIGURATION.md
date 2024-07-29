@@ -19,6 +19,12 @@ A DHCP server automatically sends the required network parameters for clients to
 
 
 **STEP 4** : Change the IP addresses of the systems from static to dynamic.
+<img width="1470" alt="Screenshot 2024-07-29 at 7 03 50 PM" src="https://github.com/user-attachments/assets/be3c6a26-1dc1-4ba8-a4b4-3e3afc1e4611">
+<img width="1470" alt="Screenshot 2024-07-29 at 7 04 00 PM" src="https://github.com/user-attachments/assets/202cc697-40dd-491e-8b94-db99f908397e">
+
+<img width="1470" alt="Screenshot 2024-07-29 at 7 04 08 PM" src="https://github.com/user-attachments/assets/c8aea3d7-0e79-4603-bdae-09e015864223">
 
 
-<img width="1470" alt="Screenshot 2024-07-29 at 7 03 50 PM" src="https://github.com/user-attachments/assets/144fc2bf-b014-44cb-b735-c103b00fc862">
+
+
+**`This is how DHCP Server works!`**
