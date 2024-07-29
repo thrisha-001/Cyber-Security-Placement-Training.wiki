@@ -1,7 +1,7 @@
 DAY - 08
 
 # What is Ollama AI ?
-Ollama is an open-source project that serves as a powerful and user-friendly platform for running LLMs on your local machine. It acts as a bridge between the complexities of LLM technology and the desire for an accessible and customizable AI experience.
+> Ollama is an open-source project that serves as a powerful and user-friendly platform for running LLMs on your local machine. It acts as a bridge between the complexities of LLM technology and the desire for an accessible and customizable AI experience.
 
 **STEP 1** : Download Ollama from the official website.
 
